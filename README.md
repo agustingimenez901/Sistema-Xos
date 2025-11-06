@@ -1,2 +1,0 @@
-# Sistema-Xos
-Discord 
